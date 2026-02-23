@@ -1,1 +1,19 @@
-<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="80 -80 200 200"><style>.st0{fill:none;stroke:#fff;stroke-width:2;stroke-miterlimit:10}.st1{fill:#63e98f}.st2{fill:#ffc912}</style><path class="st0" d="M124.3-35h112V77h-112zM180.3 20h-56M180.3 77V-34.2"/><circle class="st1" cx="208.2" cy="48.9" r="12.1"/><path class="st2" d="M168.2 7.4l-4.1-4-.4.6 4.1 4 .4-.6zm11.7 11.4l-4.1-4-.5.5 4.1 4 .5-.5zM162.6 2l-4.1-4-.5.5 4.1 4 .5-.5zm11.7 11.4l-4.1-4-.5.5 4.1 4 .5-.5zM151.5-8.9l-4.1-4-.5.5 4.1 4 .5-.5zm5.5 5.4l-4.1-4-.5.5 4.1 4 .5-.5zm-15.7-15.3l4.6 4.4-.5.5-4.6-4.4.5-.5zm-1.5-1.5l-4.1-4-.5.5 4.1 4 .5-.5zm-11.2-10.8l-4.1-4-.5.5 4.1 4 .5-.5zm5.6 5.4l-4.1-4-.5.5 4.1 4 .5-.5z"/></svg>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 19.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="80 -80 200 200" style="enable-background:new 80 -80 200 200;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#FFFFFF;stroke-width:2;stroke-miterlimit:10;}
+	.st1{fill:#63E98F;}
+	.st2{fill:#FFC912;}
+</style>
+<rect x="124.3" y="-35" class="st0" width="112" height="112"/>
+<line class="st0" x1="180.3" y1="20" x2="124.3" y2="20"/>
+<line class="st0" x1="180.3" y1="77" x2="180.3" y2="-34.2"/>
+<circle class="st1" cx="208.2" cy="48.9" r="12.1"/>
+<path class="st2" d="M168.2,7.4l-4.1-4L163.7,4l4.1,4L168.2,7.4z M179.9,18.8l-4.1-4l-0.5,0.5l4.1,4L179.9,18.8z M162.6,2l-4.1-4
+	L158-1.5l4.1,4L162.6,2z M174.3,13.4l-4.1-4l-0.5,0.5l4.1,4L174.3,13.4z M151.5-8.9l-4.1-4l-0.5,0.5l4.1,4L151.5-8.9z M157-3.5
+	l-4.1-4L152.4-7l4.1,4L157-3.5z M141.3-18.8l4.6,4.4l-0.5,0.5l-4.6-4.4L141.3-18.8z M139.8-20.3l-4.1-4l-0.5,0.5l4.1,4L139.8-20.3z
+	 M128.6-31.1l-4.1-4l-0.5,0.5l4.1,4L128.6-31.1z M134.2-25.7l-4.1-4l-0.5,0.5l4.1,4L134.2-25.7z"/>
+</svg>

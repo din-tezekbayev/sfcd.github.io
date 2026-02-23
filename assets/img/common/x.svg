@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20.385" height="20.385" viewBox="0 0 20.385 20.385"><path fill-rule="evenodd" clip-rule="evenodd" fill="#E83938" d="M20.385 1.414L18.971 0l-8.779 8.778L1.414 0 0 1.414l8.778 8.778L0 18.971l1.414 1.414 8.778-8.779 8.779 8.779 1.414-1.414-8.779-8.779z"/></svg>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="20.385px" height="20.385px" viewBox="0 0 20.385 20.385" enable-background="new 0 0 20.385 20.385" xml:space="preserve">
+<g>
+	<g>
+		<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#E83938" points="20.385,1.414 18.971,0 10.192,8.778 1.414,0 0,1.414 
+			8.778,10.192 0,18.971 1.414,20.385 10.192,11.606 18.971,20.385 20.385,18.971 11.606,10.192 		"/>
+	</g>
+</g>
+</svg>

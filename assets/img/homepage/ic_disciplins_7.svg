@@ -1,1 +1,15 @@
-<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="80 -80 200 200"><style>.st0{fill:none;stroke:#fff;stroke-width:2;stroke-miterlimit:10}.st1{fill:#c8b26f}.st2{fill:#25adff}</style><path class="st0" d="M128-54h105V94H128z"/><path class="st1" d="M181 36v-8h-1v8h1zm0 23v-8h-1v8h1zm0-34v-8h-1v8h1zm0 23v-8h-1v8h1zm0-45v-8h-1v8h1zm0 11V6h-1v8h1zm0-31v9h-1v-9h1zm0-3v-8h-1v8h1zm0-22v-8h-1v8h1zm0 11v-8h-1v8h1z"/><circle class="st2" cx="180.5" cy="63.5" r="12.5"/></svg>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 19.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="80 -80 200 200" style="enable-background:new 80 -80 200 200;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#FFFFFF;stroke-width:2;stroke-miterlimit:10;}
+	.st1{fill:#C8B26F;}
+	.st2{fill:#25ADFF;}
+</style>
+<rect x="128" y="-54" class="st0" width="105" height="148"/>
+<path class="st1" d="M181,36v-8h-1v8H181z M181,59v-8h-1v8H181z M181,25v-8h-1v8H181z M181,48v-8h-1v8H181z M181,3v-8h-1v8H181z
+	 M181,14V6h-1v8H181z M181-17v9h-1v-9H181z M181-20v-8h-1v8H181z M181-42v-8h-1v8H181z M181-31v-8h-1v8H181z"/>
+<circle class="st2" cx="180.5" cy="63.5" r="12.5"/>
+</svg>
